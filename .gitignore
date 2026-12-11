@@ -1,0 +1,5 @@
+node_modules/
+dist/
+server/raneen.db
+server/raneen.db-wal
+server/raneen.db-shm
