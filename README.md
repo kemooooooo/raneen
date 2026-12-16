@@ -13,7 +13,7 @@ npm run build    # يبني ملفات ثابتة في dist/
 - `#/home` الرئيسية: إحصائيات، رسم بياني، أحدث المستخدمين
 - `#/discover` اكتشف الغرف: بحث + فلاتر تصنيف
 - `#/room/<id>` الغرفة: المشاركون، الشات، أزرار التحكم
-- `#/agencies` الوكلات
+- `#/agencies` الوكالات
 - `#/more` المزيد
 - `#/admin` لوحة التحكم (ويب) + صفحاتها: users / rooms / agencies / content / reports / settings
 
